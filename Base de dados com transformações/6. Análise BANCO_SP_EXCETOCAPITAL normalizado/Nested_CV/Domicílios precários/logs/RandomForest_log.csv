@@ -1,0 +1,13 @@
+Model,Fold,R²,RMSE,MAE,best_params
+RandomForest,1,0.401,74.79,32.52,"{'bootstrap': False, 'max_depth': 11, 'max_features': 'log2', 'min_impurity_decrease': np.float64(0.008068573438476171), 'min_samples_leaf': 3, 'min_samples_split': 4}"
+RandomForest,2,0.494,91.054,39.227,"{'bootstrap': False, 'max_depth': 7, 'max_features': 0.25, 'min_impurity_decrease': np.float64(0.01040523264489604), 'min_samples_leaf': 8, 'min_samples_split': 8}"
+RandomForest,3,0.429,66.378,35.239,"{'bootstrap': False, 'max_depth': 7, 'max_features': 0.25, 'min_impurity_decrease': np.float64(0.01040523264489604), 'min_samples_leaf': 8, 'min_samples_split': 8}"
+RandomForest,4,0.347,106.726,40.88,"{'bootstrap': False, 'max_depth': 7, 'max_features': 0.25, 'min_impurity_decrease': np.float64(0.01040523264489604), 'min_samples_leaf': 8, 'min_samples_split': 8}"
+RandomForest,5,0.355,51.481,30.721,"{'bootstrap': False, 'max_depth': 7, 'max_features': 0.25, 'min_impurity_decrease': np.float64(0.01040523264489604), 'min_samples_leaf': 8, 'min_samples_split': 8}"
+RandomForest,6,0.41,121.767,38.744,"{'bootstrap': False, 'max_depth': 11, 'max_features': 'log2', 'min_impurity_decrease': np.float64(0.008068573438476171), 'min_samples_leaf': 3, 'min_samples_split': 4}"
+RandomForest,7,0.359,64.499,34.495,"{'bootstrap': False, 'max_depth': 12, 'max_features': 'sqrt', 'min_impurity_decrease': np.float64(0.004951502360018145), 'min_samples_leaf': 4, 'min_samples_split': 15}"
+RandomForest,8,0.476,49.279,29.836,"{'bootstrap': False, 'max_depth': 11, 'max_features': 'log2', 'min_impurity_decrease': np.float64(0.008068573438476171), 'min_samples_leaf': 3, 'min_samples_split': 4}"
+RandomForest,9,0.373,63.246,34.774,"{'bootstrap': False, 'max_depth': 7, 'max_features': 0.25, 'min_impurity_decrease': np.float64(0.01040523264489604), 'min_samples_leaf': 8, 'min_samples_split': 8}"
+RandomForest,10,0.535,55.1,30.432,"{'bootstrap': False, 'max_depth': 11, 'max_features': 'log2', 'min_impurity_decrease': np.float64(0.008068573438476171), 'min_samples_leaf': 3, 'min_samples_split': 4}"
+RandomForest,Mean,0.418,74.432,34.687,-
+RandomForest,Std,0.065,24.453,3.913,-

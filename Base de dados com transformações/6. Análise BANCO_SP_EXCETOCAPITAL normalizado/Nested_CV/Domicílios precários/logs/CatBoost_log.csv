@@ -1,0 +1,13 @@
+Model,Fold,R²,RMSE,MAE,best_params
+CatBoost,1,0.502,68.21,30.485,"{'depth': 6, 'iterations': 485, 'learning_rate': np.float64(0.06454749016213018), 'min_data_in_leaf': 21}"
+CatBoost,2,0.566,84.324,38.945,"{'depth': 5, 'iterations': 379, 'learning_rate': np.float64(0.11702599800807678), 'min_data_in_leaf': 45}"
+CatBoost,3,0.466,64.21,32.853,"{'depth': 6, 'iterations': 485, 'learning_rate': np.float64(0.06454749016213018), 'min_data_in_leaf': 21}"
+CatBoost,4,0.334,107.773,38.367,"{'depth': 6, 'iterations': 485, 'learning_rate': np.float64(0.06454749016213018), 'min_data_in_leaf': 21}"
+CatBoost,5,0.425,48.626,30.795,"{'depth': 5, 'iterations': 379, 'learning_rate': np.float64(0.11702599800807678), 'min_data_in_leaf': 45}"
+CatBoost,6,0.373,125.48,36.131,"{'depth': 4, 'iterations': 385, 'learning_rate': np.float64(0.27498407767566047), 'min_data_in_leaf': 28}"
+CatBoost,7,0.332,65.81,33.761,"{'depth': 4, 'iterations': 367, 'learning_rate': np.float64(0.08553468874760924), 'min_data_in_leaf': 2}"
+CatBoost,8,0.557,45.319,27.087,"{'depth': 6, 'iterations': 485, 'learning_rate': np.float64(0.06454749016213018), 'min_data_in_leaf': 21}"
+CatBoost,9,0.358,63.955,32.885,"{'depth': 7, 'iterations': 161, 'learning_rate': np.float64(0.1075549966080241), 'min_data_in_leaf': 35}"
+CatBoost,10,0.556,53.802,30.231,"{'depth': 4, 'iterations': 195, 'learning_rate': np.float64(0.21865482592783825), 'min_data_in_leaf': 37}"
+CatBoost,Mean,0.447,72.751,33.154,-
+CatBoost,Std,0.095,25.935,3.773,-

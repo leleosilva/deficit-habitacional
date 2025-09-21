@@ -1,0 +1,13 @@
+Model,Fold,R²,RMSE,MAE,best_params
+DecisionTree,1,0.663,110.02,69.685,"{'max_depth': 9, 'max_features': 0.75, 'min_impurity_decrease': np.float64(0.0032210781047073028), 'min_samples_leaf': 19, 'min_samples_split': 11}"
+DecisionTree,2,0.417,126.516,76.385,"{'max_depth': 19, 'max_features': 0.75, 'min_impurity_decrease': np.float64(0.009804678390152578), 'min_samples_leaf': 10, 'min_samples_split': 14}"
+DecisionTree,3,0.549,132.0,79.745,"{'max_depth': 9, 'max_features': 0.75, 'min_impurity_decrease': np.float64(0.0032210781047073028), 'min_samples_leaf': 19, 'min_samples_split': 11}"
+DecisionTree,4,0.534,137.927,71.722,"{'max_depth': 8, 'max_features': 0.5, 'min_impurity_decrease': np.float64(0.00488677289689482), 'min_samples_leaf': 18, 'min_samples_split': 16}"
+DecisionTree,5,0.504,145.929,77.839,"{'max_depth': 16, 'max_features': None, 'min_impurity_decrease': np.float64(0.0025071754396542947), 'min_samples_leaf': 27, 'min_samples_split': 7}"
+DecisionTree,6,0.493,113.607,77.562,"{'max_depth': 12, 'max_features': 0.75, 'min_impurity_decrease': np.float64(0.0031233911067827616), 'min_samples_leaf': 28, 'min_samples_split': 22}"
+DecisionTree,7,0.497,114.332,69.333,"{'max_depth': 17, 'max_features': 0.75, 'min_impurity_decrease': np.float64(0.010717820827209606), 'min_samples_leaf': 20, 'min_samples_split': 13}"
+DecisionTree,8,0.595,114.822,74.199,"{'max_depth': 5, 'max_features': None, 'min_impurity_decrease': np.float64(0.007343513447013638), 'min_samples_leaf': 2, 'min_samples_split': 22}"
+DecisionTree,9,0.448,111.753,69.419,"{'max_depth': 16, 'max_features': None, 'min_impurity_decrease': np.float64(0.0025071754396542947), 'min_samples_leaf': 27, 'min_samples_split': 7}"
+DecisionTree,10,0.459,155.047,82.8,"{'max_depth': 5, 'max_features': None, 'min_impurity_decrease': np.float64(0.007343513447013638), 'min_samples_leaf': 2, 'min_samples_split': 22}"
+DecisionTree,Mean,0.516,126.195,74.869,-
+DecisionTree,Std,0.073,15.958,4.745,-
