@@ -1,0 +1,13 @@
+Model,Fold,R²,RMSE,MAE,best_params
+ExtraTrees,1,0.141,62.453,45.721,"{'bootstrap': False, 'max_depth': 6, 'max_features': 1.0, 'min_impurity_decrease': np.float64(0.007721355474058785), 'min_samples_leaf': 11, 'min_samples_split': 18}"
+ExtraTrees,2,0.098,123.147,64.197,"{'bootstrap': False, 'max_depth': 9, 'max_features': 0.25, 'min_impurity_decrease': np.float64(0.00452568856334169), 'min_samples_leaf': 3, 'min_samples_split': 40}"
+ExtraTrees,3,0.113,119.384,59.177,"{'bootstrap': False, 'max_depth': 10, 'max_features': None, 'min_impurity_decrease': np.float64(0.0011596625222021419), 'min_samples_leaf': 2, 'min_samples_split': 21}"
+ExtraTrees,4,0.21,67.011,47.739,"{'bootstrap': True, 'max_depth': 3, 'max_features': None, 'min_impurity_decrease': np.float64(0.007059599747810114), 'min_samples_leaf': 10, 'min_samples_split': 40}"
+ExtraTrees,5,0.178,71.616,49.212,"{'bootstrap': True, 'max_depth': 12, 'max_features': 0.75, 'min_impurity_decrease': np.float64(0.009872127425763266), 'min_samples_leaf': 1, 'min_samples_split': 36}"
+ExtraTrees,6,0.144,81.809,58.415,"{'bootstrap': True, 'max_depth': 14, 'max_features': None, 'min_impurity_decrease': np.float64(0.0035877998160001694), 'min_samples_leaf': 8, 'min_samples_split': 5}"
+ExtraTrees,7,-0.03,107.285,63.466,"{'bootstrap': True, 'max_depth': 12, 'max_features': 0.75, 'min_impurity_decrease': np.float64(0.009872127425763266), 'min_samples_leaf': 1, 'min_samples_split': 36}"
+ExtraTrees,8,0.258,46.22,37.206,"{'bootstrap': False, 'max_depth': 10, 'max_features': None, 'min_impurity_decrease': np.float64(0.0011596625222021419), 'min_samples_leaf': 2, 'min_samples_split': 21}"
+ExtraTrees,9,0.427,76.43,51.654,"{'bootstrap': False, 'max_depth': 10, 'max_features': None, 'min_impurity_decrease': np.float64(0.0011596625222021419), 'min_samples_leaf': 2, 'min_samples_split': 21}"
+ExtraTrees,10,0.051,112.2,79.257,"{'bootstrap': False, 'max_depth': 6, 'max_features': 1.0, 'min_impurity_decrease': np.float64(0.007721355474058785), 'min_samples_leaf': 11, 'min_samples_split': 18}"
+ExtraTrees,Mean,0.159,86.756,55.604,-
+ExtraTrees,Std,0.124,26.753,11.88,-
